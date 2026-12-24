@@ -1,0 +1,16 @@
+{
+  "experiment_id": "exp_003",
+  "next_action": "stripe_payment_link_setup",
+  "description": "Skapa Stripe Payment Link för Pro-export (149 SEK). Manuell konfiguration krävs eftersom STRIPE_API_KEY inte finns tillgänglig.",
+  "deadline": "2027-01-07T12:00:00Z",
+  "ev": 350.0,
+  "status": "pending",
+  "created": "2026-12-24T17:30:00Z",
+  "steps": [
+    "1. Gå till Stripe Dashboard → Products → Create product",
+    "2. Namn: 's4validator Pro — XLSX-export + PC8-reparation', Pris: 149 SEK engångsbelopp",
+    "3. Skapa Payment Link → Kopiera länken",
+    "4. Uppdatera docs/index.html med den faktiska Stripe-länken",
+    "5. Commit och push till GitHub"
+  ]
+}

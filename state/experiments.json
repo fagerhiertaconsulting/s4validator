@@ -1,0 +1,21 @@
+{
+  "exp_003": {
+    "name": "s4validator",
+    "status": "published",
+    "description": "Klientbaserad SIE 4-validering med GitHub Pages + Stripe-monetarisering",
+    "ev_score": 350.0,
+    "deployed_url": "https://fagerhiertaconsulting.github.io/s4validator/",
+    "last_updated": "2026-12-24T17:30:00Z",
+    "phase": "PUBLISHED",
+    "kill_deadline": "2027-01-07T12:00:00Z",
+    "max_spend_sek": 0,
+    "revenue_sek": 0,
+    "notes": [
+      "SIE 4-planetextparser (cp437) med korrekt VER-detektion",
+      "100% klientbaserad HTML/JS-validering (ingen server)",
+      "GitHub Pages live på master-branchen",
+      "Stripe Payment Link väntar på manuell konfiguration",
+      "SEO-mål: 'konvertera SIE4 till Excel', 'laga trasig SIE-fil åäö PC8', 'kontrollera SIE4-fil'"
+    ]
+  }
+}
