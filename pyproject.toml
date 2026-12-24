@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "s4validator"
+version = "0.1.0"
+description = "SIE4 (Swedish accounting standard) XML file validator"
+requires-python = ">=3.10"
+dependencies = []
+license = {text = "MIT"}
+authors = [{name = "Portfolio Engine"}]
+keywords = ["s4", "sie4", "xml", "validator", "swedish", "accounting"]
+
+[project.scripts]
+s4validator = "s4validator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["s4validator*"]
